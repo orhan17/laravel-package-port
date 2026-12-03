@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "`auth.Login` can switch the logged-in user, but nothing remembers the original user or switches back."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-impersonate-go",
+            "url": "https://github.com/orhan17/laravel-impersonate-go",
+            "notes": "Port of laravel-impersonate: take and leave an impersonation with the original user kept in the session, CanImpersonate and CanBeImpersonated checks, a middleware that keeps impersonators out of pages, ready-made routes and events. Early v0.x release."
         },
         "rust": {
             "status": "ported",
