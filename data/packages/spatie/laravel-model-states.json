@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Named string types with constants cover the states themselves, but not transitions."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-model-states-go",
+            "url": "https://github.com/orhan17/laravel-model-states-go",
+            "notes": "Port of laravel-model-states: states as constants of a named string type, allowed and custom transitions in one transaction with a row lock, guards, a StateChanged event, query scopes and a validation rule. Early v0.x release."
         },
         "rust": {
             "status": "ported",
