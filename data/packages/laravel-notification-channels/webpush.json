@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Web Push notification channel yet. `webpush-go` could send the pushes from a package channel.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-webpush-go",
+            "url": "https://github.com/orhan17/laravel-webpush-go",
+            "notes": "Notification channel with push subscriptions in the package's table, aes128gcm and VAPID on Go's standard library. Declarative Web Push messages are not ported yet.",
             "alternatives": [
                 {
                     "name": "github.com/SherClockHolmes/webpush-go",
