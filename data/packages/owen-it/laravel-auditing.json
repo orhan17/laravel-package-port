@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet. Model events are built in, so changes can be recorded by hand."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-auditing-go",
+            "url": "https://github.com/orhan17/laravel-auditing-go",
+            "notes": "Port of laravel-auditing: audits of created, updated and deleted models in the same audits table, with the user, URL, IP address and user agent, included and excluded attributes, strict mode, redactors, tags, thresholds, custom events, transitions and queued writes. Early v0.x release."
         },
         "rust": {
             "status": "ported",
