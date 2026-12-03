@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Go equivalent yet."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-tenancy-go",
+            "url": "https://github.com/orhan17/laravel-tenancy-go",
+            "notes": "Port of tenancy: a database or a PostgreSQL schema for each tenant, or every tenant in one database with a tenant_id scope. Domain, subdomain, path and request data identification, tenancy in the request context for queries, cache, logs and queued jobs, tenant storage, tenants:* commands and events. Early v0.x release."
         },
         "rust": {
             "status": "needs-port",
