@@ -12,6 +12,10 @@
                 {
                     "name": "github.com/xuri/excelize/v2",
                     "url": "https://github.com/qax-os/excelize"
+                },
+                {
+                    "name": "github.com/orhan17/laravel-fast-excel-go",
+                    "url": "https://github.com/orhan17/laravel-fast-excel-go"
                 }
             ]
         },
