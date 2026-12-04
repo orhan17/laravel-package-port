@@ -12,6 +12,10 @@
                 {
                     "name": "github.com/ua-parser/uap-go",
                     "url": "https://github.com/ua-parser/uap-go"
+                },
+                {
+                    "name": "github.com/orhan17/laravel-agent-go",
+                    "url": "https://github.com/orhan17/laravel-agent-go"
                 }
             ]
         },
