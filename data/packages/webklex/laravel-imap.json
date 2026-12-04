@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/emersion/go-imap/v2` is a general-purpose library, not a Laravel package. An IMAP client library.",
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-imap-go",
+            "url": "https://github.com/orhan17/laravel-imap-go",
+            "notes": "Port of laravel-imap and php-imap on go-imap v2: named accounts with SSL, STARTTLS and XOAUTH2, folders, a query builder with pagination, decoded bodies, attachments saved to storage, flags, move and copy with events, and an imap:idle command. Early release (v0.x).",
             "alternatives": [
                 {
                     "name": "github.com/emersion/go-imap/v2",
