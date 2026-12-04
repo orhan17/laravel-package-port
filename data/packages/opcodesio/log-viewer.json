@@ -6,8 +6,10 @@
     "first_party": false,
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No log viewer yet. Logs go to stderr by default; the `daily` channel writes files to `storage/logs`."
+            "status": "ported",
+            "name": "github.com/orhan17/laravel-log-viewer-go",
+            "url": "https://github.com/orhan17/laravel-log-viewer-go",
+            "notes": "Port of Log Viewer with the package's own interface: Laravel Go's daily logs in text and JSON and PHP laravel.log files, regex search, level filters, folders, signed downloads, deleting files, and an index that reads only what was added. Early release (v0.x)."
         },
         "rust": {
             "status": "ported",
